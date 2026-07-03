@@ -1,0 +1,6 @@
+# CEF NAV factor-regression MVP — core dependencies
+pandas==3.0.3         # data tables (DataFrames): load, align, and transform price/return series
+yfinance==1.4.1       # pull historical ETF/fund prices from Yahoo Finance
+statsmodels==0.14.6   # OLS regression with the stats output (betas, t-stats, R^2) we need
+matplotlib==3.11.0    # plots: rolling-beta charts, the NMZ junk-beta sign flip
+jupyter==1.1.1        # notebooks for interactive, step-by-step exploration
